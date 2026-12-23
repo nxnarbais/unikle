@@ -1,0 +1,27 @@
+.gitignore
+  s_762344cb642e9a::t_ff427d15b8e086 1-24
+.vscode/extensions.json
+  s_762344cb642e9a::t_b742ba24c07637 1-4
+.vscode/launch.json
+  s_762344cb642e9a::t_2c7f564da61b6c 1-11
+public/favicon.svg
+  s_762344cb642e9a::t_fc285c2834c2cf 1-9
+tsconfig.json
+  s_762344cb642e9a::t_ba7e334c92dd1a 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2bc78e33b4caa9318db9d47062299fe1814e62ea",
+  "prompts": {},
+  "sessions": {
+    "s_762344cb642e9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27abe-4ee3-7993-92cc-13e97fb01b49",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nicolas Narbais <nicolas.narbais@gmail.com>"
+    }
+  }
+}
