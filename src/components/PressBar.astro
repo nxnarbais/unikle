@@ -1,0 +1,65 @@
+<section class="press-bar" aria-label="Vu dans la presse">
+  <div class="container press-inner">
+    <span class="press-label">Ils parlent du cargo béarnais</span>
+    <ul class="press-logos">
+      <li><img src="media/press/france3.png" alt="France 3" width="90" height="32" loading="lazy" /></li>
+      <li><img src="media/press/sud-ouest.png" alt="Sud Ouest" width="110" height="32" loading="lazy" /></li>
+      <li><img src="media/press/larep.png" alt="La République des Pyrénées" width="120" height="32" loading="lazy" /></li>
+      <li><img src="media/press/placeco.png" alt="Placeco" width="100" height="32" loading="lazy" /></li>
+      <li><img src="media/press/presslib.png" alt="PressLib" width="100" height="32" loading="lazy" /></li>
+      <li><img src="media/press/vie-eco.png" alt="La Vie Économique" width="110" height="32" loading="lazy" /></li>
+      <li><img src="media/press/bikepacking.png" alt="France Bikepacking" width="100" height="32" loading="lazy" /></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+  .press-bar {
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-light);
+    padding-block: 1.4rem;
+  }
+
+  .press-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .press-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-dark-muted);
+    white-space: nowrap;
+  }
+
+  .press-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.8rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    flex-wrap: wrap;
+  }
+
+  .press-logos img {
+    height: 28px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(100%) contrast(1.05);
+    opacity: 0.72;
+    transition: opacity 0.2s ease, filter 0.2s ease;
+  }
+
+  .press-logos img:hover {
+    filter: none;
+    opacity: 1;
+  }
+</style>

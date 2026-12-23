@@ -1,0 +1,83 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Unikle — Retour à l'accueil">
+      <img src="media/logo-white.png" alt="Unikle" width="126" height="42" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#pour-qui">Pros &amp; Familles</a>
+      <a href="#biporteur">Le Biporteur</a>
+      <a href="#atelier">L’Atelier</a>
+      <a href="#location">Location</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#location" class="btn btn--secondary-dark btn--sm">Louer un cargo</a>
+      <button type="button" class="btn btn--primary btn--sm" data-open-quote="devis">
+        Demander un devis
+      </button>
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(14, 17, 23, 0.88);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-dark);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 74px;
+  }
+
+  .brand img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    color: var(--text-light-muted);
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+
+  .main-nav a:hover {
+    color: var(--text-light);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .btn--sm {
+    padding: 0.62rem 1.1rem;
+    font-size: 0.86rem;
+  }
+
+  @media (max-width: 920px) {
+    .main-nav {
+      display: none;
+    }
+  }
+
+  @media (max-width: 520px) {
+    .header-actions .btn--secondary-dark {
+      display: none;
+    }
+  }
+</style>

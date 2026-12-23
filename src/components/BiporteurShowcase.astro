@@ -1,0 +1,240 @@
+<section id="biporteur" class="section section--dark">
+  <div class="container">
+    <div class="durability-banner">
+      <div class="durability-media">
+        <img
+          src="media/durability-wheelie.jpg"
+          alt="Démonstration de solidité : un VTT en wheeling directement sur le plateau du biporteur Unikle"
+          width="800"
+          height="800"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="durability-copy">
+        <span class="eyebrow eyebrow--light">Robustesse prouvée sur le terrain</span>
+        <h2>Construit en acier Chromoly.<br />Testé bien au-delà du raisonnable.</h2>
+        <p>
+          La plupart des cargos du marché sont en aluminium soudé en grande série. Chez Unikle,
+          chaque châssis est cintré, grugé et soudé à Lucq-de-Béarn en <strong>acier chrome-molybdène</strong> :
+          plus confortable sur mauvais revêtement, infiniment plus résistant à la fatigue et réparable toute sa vie.
+        </p>
+
+        <ul class="highlight-list">
+          <li><strong>200 kg de charge totale autorisée</strong> (dont 47 kg pour le vélo)</li>
+          <li><strong>Freinage double sécurité</strong> : électrique régénératif avant + hydraulique AV/AR</li>
+          <li><strong>Direction 2×2 câbles + gaines Kevlar</strong> : précise et sans jeu</li>
+          <li><strong>Équipé de série</strong> : éclairages Supernova, port USB, prise 12V, béquille tout-terrain</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="specs-wrapper">
+      <div class="specs-head">
+        <h3>Fiche technique — Le Biporteur Unikle</h3>
+        <button type="button" class="btn btn--primary" data-open-quote="devis">
+          Recevoir un devis personnalisé
+        </button>
+      </div>
+
+      <dl class="specs-grid">
+        <div>
+          <dt>Cadre</dt>
+          <dd>Fabriqué à Lucq-de-Béarn · Acier chrome-molybdène</dd>
+        </div>
+        <div>
+          <dt>Roues &amp; Pneus</dt>
+          <dd>Avant 20" · Arrière 27,5" · Pneus anti-crevaison</dd>
+        </div>
+        <div>
+          <dt>Dimensions</dt>
+          <dd>Largeur 70 cm · Longueur 2,5 m</dd>
+        </div>
+        <div>
+          <dt>Caisse avant</dt>
+          <dd>225 L · 80 kg · 2 enfants ou 1 adulte</dd>
+        </div>
+        <div>
+          <dt>Batterie &amp; Autonomie</dt>
+          <dd>Min. 1,3 kWh · jusqu’à 200 km* <small>(*à vide sur le plat)</small></dd>
+        </div>
+        <div>
+          <dt>Motorisation</dt>
+          <dd>Moteur roue avant très silencieux + assistance marche/démarrage</dd>
+        </div>
+        <div>
+          <dt>Freinage</dt>
+          <dd>Électrique régénératif (AV) + hydraulique (AV et AR)</dd>
+        </div>
+        <div>
+          <dt>Modularité &amp; Options</dt>
+          <dd>Tubes supérieurs amovibles · Recharge solaire en option</dd>
+        </div>
+      </dl>
+
+      <div class="kits-strip">
+        <div>
+          <strong>Vous bricolez ou avez déjà un cargo ?</strong>
+          <span>Unikle propose aussi le <em>Kit électrification</em> et le <em>Kit cadre prêt à customiser</em>.</span>
+        </div>
+        <button type="button" class="btn btn--secondary-dark" data-open-quote="kits">
+          Demander les tarifs Kits
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .durability-banner {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: clamp(2rem, 4vw, 3.8rem);
+    align-items: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .durability-media {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-dark);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .durability-media img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .durability-copy h2 {
+    font-size: clamp(1.85rem, 3.4vw, 2.7rem);
+    margin-top: 0.7rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .durability-copy p {
+    color: var(--text-light-muted);
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .durability-copy strong {
+    color: var(--text-light);
+  }
+
+  .highlight-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .highlight-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-light-muted);
+  }
+
+  .highlight-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #ff6b72;
+    font-weight: 700;
+  }
+
+  .specs-wrapper {
+    background: var(--bg-dark-elevated);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.5rem, 3vw, 2.4rem);
+  }
+
+  .specs-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.8rem;
+  }
+
+  .specs-head h3 {
+    font-size: 1.55rem;
+  }
+
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0;
+  }
+
+  .specs-grid > div {
+    background: var(--bg-dark-card);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.1rem;
+  }
+
+  .specs-grid dt {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #ff6b72;
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+  }
+
+  .specs-grid dd {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--text-light);
+    line-height: 1.4;
+  }
+
+  .specs-grid small {
+    color: var(--text-light-muted);
+    font-size: 0.78rem;
+  }
+
+  .kits-strip {
+    margin-top: 1.6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--border-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .kits-strip strong {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .kits-strip span {
+    color: var(--text-light-muted);
+    font-size: 0.92rem;
+  }
+
+  @media (max-width: 980px) {
+    .durability-banner {
+      grid-template-columns: 1fr;
+    }
+
+    .specs-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 560px) {
+    .specs-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,401 @@
+<section id="pour-qui" class="section section--light">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Deux usages, une même exigence</span>
+      <h2>Pensé pour la rentabilité des pros. Taillé pour la liberté des familles.</h2>
+      <p>
+        Choisissez votre profil pour voir comment le biporteur Unikle s’adapte à votre quotidien —
+        sans compromis sur la solidité.
+      </p>
+    </div>
+
+    <div class="audience-tabs" role="tablist" aria-label="Profil d'utilisation Unikle">
+      <button
+        type="button"
+        role="tab"
+        id="tab-pro"
+        aria-selected="true"
+        aria-controls="panel-pro"
+        class="tab-btn is-active"
+        data-tab="pro"
+      >
+        Professionnels &amp; Artisans (ROI)
+      </button>
+      <button
+        type="button"
+        role="tab"
+        id="tab-famille"
+        aria-selected="false"
+        aria-controls="panel-famille"
+        class="tab-btn"
+        data-tab="famille"
+      >
+        Familles &amp; Voyage à vélo
+      </button>
+    </div>
+
+    <!-- PRO PANEL -->
+    <div id="panel-pro" role="tabpanel" aria-labelledby="tab-pro" class="tab-panel is-active">
+      <div class="panel-grid">
+        <div class="cards-col">
+          <article class="benefit-card">
+            <span class="card-tag">Rentabilité immédiate</span>
+            <h3>Remplacez un utilitaire sur vos trajets &lt; 25 km</h3>
+            <p>
+              Zéro carburant, zéro assurance utilitaire, zéro zone ZFE. Rechargez pour moins de
+              0,25 € par plein de 200 km et garez-vous au pied du client ou du chantier.
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="card-tag">Sur-mesure atelier</span>
+            <h3>Caisse, rack ou plateau adapté à votre métier</h3>
+            <p>
+              Paysagiste, boulanger, plombier, livreur dernier kilomètre : Adrien adapte la géométrie,
+              les points d’ancrage et la caisse (jusqu’à 225 L / 80 kg avant, 200 kg total).
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="card-tag">Zéro immobilisation</span>
+            <h3>Acier Chromoly réparable partout</h3>
+            <p>
+              Contrairement aux cadres aluminium jetables, un châssis acier se répare et dure des
+              décennies. Votre outil de travail ne vous lâche pas en pleine saison.
+            </p>
+          </article>
+        </div>
+
+        <aside class="roi-box" aria-label="Simulateur d'économies professionnelles">
+          <div class="roi-head">
+            <span class="eyebrow eyebrow--light">Simulateur indicatif</span>
+            <h3>Combien coûte votre utilitaire chaque année ?</h3>
+          </div>
+
+          <label class="slider-group">
+            <span>Distance pro remplacée : <strong id="km-val">120 km</strong> / semaine</span>
+            <input id="km-slider" type="range" min="30" max="400" step="10" value="120" />
+          </label>
+
+          <label class="slider-group">
+            <span>Coût kilométrique utilitaire (carburant + entretien + parking) : <strong id="cost-val">0,45 €</strong> / km</span>
+            <input id="cost-slider" type="range" min="0.25" max="0.80" step="0.05" value="0.45" />
+          </label>
+
+          <div class="roi-result">
+            <div>
+              <span class="roi-label">Économie annuelle estimée</span>
+              <strong id="savings-val" class="roi-big">2 780 € / an</strong>
+            </div>
+            <div>
+              <span class="roi-label">CO₂ évité (ordre de grandeur)</span>
+              <strong id="co2-val" class="roi-sub">~1 120 kg / an</strong>
+            </div>
+          </div>
+
+          <p class="roi-note">
+            Estimation indicative basée sur 52 semaines et ~0,15 €/100 km d’électricité.
+            Aides à l’achat pro (CEE / collectivités) possibles selon votre département.
+          </p>
+
+          <button type="button" class="btn btn--primary roi-cta" data-open-quote="devis-pro">
+            Chiffrer mon biporteur pro
+          </button>
+        </aside>
+      </div>
+    </div>
+
+    <!-- FAMILLE PANEL -->
+    <div id="panel-famille" role="tabpanel" aria-labelledby="tab-famille" class="tab-panel" hidden>
+      <div class="panel-grid panel-grid--family">
+        <div class="cards-col">
+          <article class="benefit-card">
+            <span class="card-tag">Quotidien serein</span>
+            <h3>2 enfants (ou 1 adulte) + les courses, sans voiture</h3>
+            <p>
+              La caisse avant de 225 L (80 kg) offre un centre de gravité bas : le vélo reste agile,
+              stable à l’arrêt grâce à sa béquille tout-terrain, et sécurisant.
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="card-tag">Moteur &amp; relief</span>
+            <h3>Les coteaux du Béarn avalés en silence</h3>
+            <p>
+              Son moteur roue avant puissant et très silencieux, couplé au capteur de pédalier et à
+              l’aide au démarrage au guidon, grimpe même chargé à bloc.
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="card-tag">Évasion &amp; bikepacking</span>
+            <h3>Jusqu’à 200 km d’autonomie pour voyager loin</h3>
+            <p>
+              Batterie minimum 1,3 kWh, port USB, prise 12V, freinage régénératif et recharge solaire
+              en option : partez le week-end ou traversez la France sans angoisse de panne.
+            </p>
+          </article>
+        </div>
+
+        <div class="family-visual">
+          <img
+            src="media/location-couple.jpg"
+            alt="Voyageurs souriants sur leurs vélos cargos Unikle sur une route de campagne en Béarn"
+            width="900"
+            height="675"
+            loading="lazy"
+          />
+          <div class="family-caption">
+            <strong>Tubes supérieurs amovibles &amp; accessoires sur-mesure</strong>
+            <span>Passez du transport d’enfants au voyage longue distance en quelques minutes.</span>
+            <button type="button" class="btn btn--primary" data-open-quote="devis-famille">
+              Configurer mon vélo famille
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('[data-tab]');
+  const panels: Record<string, HTMLElement | null> = {
+    pro: document.getElementById('panel-pro'),
+    famille: document.getElementById('panel-famille'),
+  };
+
+  tabs.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      if (!target) return;
+
+      tabs.forEach((t) => {
+        const active = t.dataset.tab === target;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+
+      Object.entries(panels).forEach(([key, panel]) => {
+        if (!panel) return;
+        const active = key === target;
+        panel.hidden = !active;
+        panel.classList.toggle('is-active', active);
+      });
+    });
+  });
+
+  const kmSlider = document.getElementById('km-slider') as HTMLInputElement | null;
+  const costSlider = document.getElementById('cost-slider') as HTMLInputElement | null;
+  const kmVal = document.getElementById('km-val');
+  const costVal = document.getElementById('cost-val');
+  const savingsVal = document.getElementById('savings-val');
+  const co2Val = document.getElementById('co2-val');
+
+  function updateRoi() {
+    if (!kmSlider || !costSlider || !kmVal || !costVal || !savingsVal || !co2Val) return;
+    const kmWeek = Number(kmSlider.value);
+    const costKm = Number(costSlider.value);
+    const annualKm = kmWeek * 52;
+    const elecCost = (annualKm / 100) * 0.15;
+    const savings = Math.max(0, Math.round(annualKm * costKm - elecCost));
+    const co2 = Math.round(annualKm * 0.18);
+
+    kmVal.textContent = `${kmWeek} km`;
+    costVal.textContent = `${costKm.toFixed(2).replace('.', ',')} €`;
+    savingsVal.textContent = `${savings.toLocaleString('fr-FR')} € / an`;
+    co2Val.textContent = `~${co2.toLocaleString('fr-FR')} kg / an`;
+  }
+
+  kmSlider?.addEventListener('input', updateRoi);
+  costSlider?.addEventListener('input', updateRoi);
+  updateRoi();
+</script>
+
+<style>
+  .audience-tabs {
+    display: inline-flex;
+    background: #e9e5dc;
+    padding: 0.35rem;
+    border-radius: 999px;
+    gap: 0.35rem;
+    margin-bottom: 2.2rem;
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    border: 0;
+    background: transparent;
+    padding: 0.78rem 1.4rem;
+    border-radius: 999px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.94rem;
+    color: var(--text-dark-muted);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .tab-btn.is-active {
+    background: var(--text-dark);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(14, 17, 23, 0.18);
+  }
+
+  .panel-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2rem;
+    align-items: stretch;
+  }
+
+  .cards-col {
+    display: grid;
+    gap: 1.15rem;
+  }
+
+  .benefit-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.6rem;
+    box-shadow: var(--shadow-card);
+  }
+
+  .card-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--crimson);
+    background: var(--crimson-soft);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.65rem;
+  }
+
+  .benefit-card h3 {
+    font-size: 1.24rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .benefit-card p {
+    color: var(--text-dark-muted);
+    font-size: 0.96rem;
+  }
+
+  .roi-box {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.4rem;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .roi-head h3 {
+    font-size: 1.5rem;
+    margin-top: 0.45rem;
+  }
+
+  .slider-group {
+    display: grid;
+    gap: 0.55rem;
+    font-size: 0.9rem;
+    color: var(--text-light-muted);
+  }
+
+  .slider-group strong {
+    color: #fff;
+  }
+
+  .slider-group input[type='range'] {
+    width: 100%;
+    accent-color: var(--crimson);
+    cursor: pointer;
+  }
+
+  .roi-result {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    background: var(--bg-dark-card);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-md);
+    padding: 1.2rem;
+  }
+
+  .roi-label {
+    display: block;
+    font-size: 0.76rem;
+    color: var(--text-light-muted);
+    margin-bottom: 0.25rem;
+  }
+
+  .roi-big {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.65rem;
+    color: #ff6b72;
+  }
+
+  .roi-sub {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.25rem;
+    color: #fff;
+  }
+
+  .roi-note {
+    font-size: 0.78rem;
+    color: var(--text-light-muted);
+    line-height: 1.45;
+  }
+
+  .roi-cta {
+    width: 100%;
+  }
+
+  .family-visual {
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .family-visual img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+  }
+
+  .family-caption {
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .family-caption strong {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.2rem;
+  }
+
+  .family-caption span {
+    color: var(--text-dark-muted);
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 920px) {
+    .panel-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

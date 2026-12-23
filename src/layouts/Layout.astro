@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Unikle — Vélos cargos sur-mesure en acier Chromoly | Made in Béarn (64)',
+  description = 'Artisan cadreur à Lucq-de-Béarn. Biporteurs électriques ultra-robustes pour professionnels (ROI, flotte) et familles. 200 km d’autonomie, 200 kg de charge, location et devis sur-mesure.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="media/logo-dark.png" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

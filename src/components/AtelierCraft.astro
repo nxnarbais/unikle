@@ -1,0 +1,181 @@
+<section id="atelier" class="section section--white">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Savoir-faire artisanal</span>
+      <h2>Des tubes bruts de 6 mètres au vélo de votre vie.</h2>
+      <p>
+        Ici, pas d’importation en carton. Chaque cadre Unikle naît à Lucq-de-Béarn :
+        cintrage, grugeage, pointage au marbre et soudure à la main.
+      </p>
+    </div>
+
+    <div class="atelier-grid">
+      <div class="video-card">
+        <video
+          controls
+          loading="lazy"
+          autoplay
+          loop
+          muted
+          playsinline
+          width="720"
+          height="405"
+          poster="media/atelier-cintrage.jpg"
+          preload="metadata"
+        >
+          <source src="media/cintrage-atelier.mp4" type="video/mp4" />
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+        <div class="video-caption">
+          <strong>Cintrage en direct à l’atelier</strong>
+          <span>Mise en forme des tubes Chromoly sur outillage dédié.</span>
+        </div>
+      </div>
+
+      <div class="craft-gallery">
+        <figure class="craft-item">
+          <img
+            src="media/atelier-grugeage.jpg"
+            alt="Grugeage de précision sur tube acier dans le gabarit Unikle"
+            width="600"
+            height="400"
+            loading="lazy"
+          />
+          <figcaption><strong>01. Grugeage</strong> — Ajustage millimétré des jonctions de tubes.</figcaption>
+        </figure>
+
+        <figure class="craft-item">
+          <img
+            src="media/atelier-marbre.jpg"
+            alt="Cadre Unikle positionné sur le marbre de soudure à Lucq-de-Béarn"
+            width="600"
+            height="400"
+            loading="lazy"
+          />
+          <figcaption><strong>02. Marbre &amp; Soudure</strong> — Géométrie rigoureuse et soudures durables.</figcaption>
+        </figure>
+
+        <figure class="craft-item">
+          <img
+            src="media/plaque-unikle.jpg"
+            alt="Plaque acier frappée UNIKLE sur le châssis"
+            width="600"
+            height="400"
+            loading="lazy"
+          />
+          <figcaption><strong>03. Finition Béarn</strong> — Plaque frappée, peinture et montage sur-mesure.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function syncReducedMotion(prefersReduced: boolean) {
+    for (const video of document.querySelectorAll<HTMLVideoElement>('video[autoplay]')) {
+      if (prefersReduced) {
+        video.removeAttribute('autoplay');
+        video.pause();
+      }
+    }
+  }
+  syncReducedMotion(reducedMotionQuery.matches);
+  reducedMotionQuery.addEventListener('change', (e) => syncReducedMotion(e.matches));
+</script>
+
+<style>
+  .atelier-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 1.8rem;
+    align-items: start;
+  }
+
+  .video-card {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .video-card video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #000;
+  }
+
+  .video-caption {
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .video-caption strong {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.1rem;
+  }
+
+  .video-caption span {
+    color: var(--text-light-muted);
+    font-size: 0.9rem;
+  }
+
+  .craft-gallery {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .craft-item {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 1rem;
+    align-items: center;
+    background: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    padding-right: 1rem;
+  }
+
+  .craft-item img {
+    width: 140px;
+    height: 106px;
+    object-fit: cover;
+  }
+
+  .craft-item figcaption {
+    font-size: 0.92rem;
+    color: var(--text-dark-muted);
+  }
+
+  .craft-item strong {
+    color: var(--text-dark);
+  }
+
+  @media (max-width: 920px) {
+    .atelier-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .craft-item {
+      grid-template-columns: 1fr;
+      padding-right: 0;
+    }
+
+    .craft-item img {
+      width: 100%;
+      height: 180px;
+    }
+
+    .craft-item figcaption {
+      padding: 0 1rem 1rem;
+    }
+  }
+</style>

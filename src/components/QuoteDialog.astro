@@ -1,0 +1,224 @@
+<dialog id="quote-dialog" class="quote-dialog" aria-labelledby="quote-dialog-title">
+  <div class="dialog-head">
+    <div>
+      <span class="eyebrow">Atelier Unikle · Lucq-de-Béarn</span>
+      <h2 id="quote-dialog-title">Votre demande sur-mesure</h2>
+    </div>
+    <button type="button" class="close-btn" id="close-quote-dialog" aria-label="Fermer la fenêtre">
+      ✕
+    </button>
+  </div>
+
+  <form id="quote-form" class="quote-form">
+    <div class="form-row">
+      <label>
+        Type de demande
+        <select name="type" id="quote-type" required>
+          <option value="Devis Biporteur Pro">Devis Biporteur — Professionnel</option>
+          <option value="Devis Biporteur Famille">Devis Biporteur — Famille / Voyage</option>
+          <option value="Location / Essai">Location / Essai en Béarn</option>
+          <option value="Kit électrification / Kit cadre">Kit électrification / Kit cadre</option>
+        </select>
+      </label>
+
+      <label>
+        Nom / Entreprise
+        <input type="text" name="name" required placeholder="Ex : Atelier Dupont / Marie L." />
+      </label>
+    </div>
+
+    <div class="form-row">
+      <label>
+        Email
+        <input type="email" name="email" required placeholder="vous@exemple.fr" />
+      </label>
+
+      <label>
+        Téléphone
+        <input type="tel" name="phone" placeholder="06 00 00 00 00" />
+      </label>
+    </div>
+
+    <label>
+      Votre besoin (charge, terrain, dates de location, aménagement souhaité…)
+      <textarea
+        name="message"
+        rows="4"
+        required
+        placeholder="Décrivez votre usage en quelques lignes..."
+      ></textarea>
+    </label>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn--primary">
+        Préparer l’envoi vers bonjour@unikle.fr
+      </button>
+      <span class="form-hint">Ou appelez directement le 06 76 89 55 54</span>
+    </div>
+
+    <p id="quote-feedback" class="form-feedback" hidden></p>
+  </form>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('quote-dialog') as HTMLDialogElement | null;
+  const closeBtn = document.getElementById('close-quote-dialog');
+  const typeSelect = document.getElementById('quote-type') as HTMLSelectElement | null;
+  const form = document.getElementById('quote-form') as HTMLFormElement | null;
+  const feedback = document.getElementById('quote-feedback');
+
+  const presetMap: Record<string, string> = {
+    devis: 'Devis Biporteur Pro',
+    'devis-pro': 'Devis Biporteur Pro',
+    'devis-famille': 'Devis Biporteur Famille',
+    location: 'Location / Essai',
+    kits: 'Kit électrification / Kit cadre',
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-open-quote]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      if (!dialog) return;
+      const mode = trigger.dataset.openQuote ?? 'devis';
+      if (typeSelect && presetMap[mode]) {
+        typeSelect.value = presetMap[mode];
+      }
+      if (feedback) feedback.hidden = true;
+      dialog.showModal();
+    });
+  });
+
+  closeBtn?.addEventListener('click', () => dialog?.close());
+
+  // Light dismiss on backdrop click
+  dialog?.addEventListener('click', (e) => {
+    if (e.target === dialog) {
+      dialog.close();
+    }
+  });
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const type = String(data.get('type') ?? '');
+    const name = String(data.get('name') ?? '');
+    const email = String(data.get('email') ?? '');
+    const phone = String(data.get('phone') ?? '');
+    const message = String(data.get('message') ?? '');
+
+    const subject = encodeURIComponent(`[Site Unikle] ${type} — ${name}`);
+    const body = encodeURIComponent(
+      `Demande : ${type}\nNom / Entreprise : ${name}\nEmail : ${email}\nTéléphone : ${phone || 'Non renseigné'}\n\nMessage :\n${message}`
+    );
+
+    if (feedback) {
+      feedback.textContent =
+        'Votre client mail va s’ouvrir avec le récapitulatif pré-rempli vers bonjour@unikle.fr.';
+      feedback.hidden = false;
+    }
+
+    window.location.href = `mailto:bonjour@unikle.fr?subject=${subject}&body=${body}`;
+  });
+</script>
+
+<style>
+  .quote-dialog {
+    width: min(620px, calc(100% - 2rem));
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 1.8rem;
+    background: var(--bg-white);
+    color: var(--text-dark);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .dialog-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .dialog-head h2 {
+    font-size: 1.55rem;
+    margin-top: 0.35rem;
+  }
+
+  .close-btn {
+    border: 1px solid var(--border-light);
+    background: var(--bg-light);
+    color: var(--text-dark);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+    display: grid;
+    place-items: center;
+  }
+
+  .quote-form {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  label {
+    display: grid;
+    gap: 0.35rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-dark);
+  }
+
+  input,
+  select,
+  textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    padding: 0.72rem 0.9rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border-light);
+    background: #fff;
+    color: var(--text-dark);
+  }
+
+  input:user-invalid,
+  textarea:user-invalid {
+    border-color: var(--crimson);
+  }
+
+  .form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.35rem;
+  }
+
+  .form-hint {
+    font-size: 0.82rem;
+    color: var(--text-dark-muted);
+  }
+
+  .form-feedback {
+    background: #edf7ed;
+    color: #1e4620;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+
+  @media (max-width: 580px) {
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

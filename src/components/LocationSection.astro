@@ -1,0 +1,135 @@
+<section id="location" class="section section--light">
+  <div class="container">
+    <div class="location-layout">
+      <div class="location-copy">
+        <span class="eyebrow">Location &amp; Voyage à vélo</span>
+        <h2>Testez-le en conditions réelles. Ou partez explorer le Béarn.</h2>
+        <p>
+          À la journée, le temps d’un week-end entre les vignes de Jurançon et les gaves,
+          ou pour une vraie itinérance vers l’océan ou l’Espagne : nos biporteurs électriques
+          de location sont prêts pour l’aventure, avec enfants, bagages ou pique-nique.
+        </p>
+
+        <ul class="loc-perks">
+          <li><strong>Idéal avant d’acheter</strong> — Vérifiez la prise en main et le couple en côte.</li>
+          <li><strong>Accessible à tous</strong> — Assistance électrique puissante pour oublier le dénivelé.</li>
+          <li><strong>Tout tient, tout roule</strong> — Caisse 225 L prête pour les familles ou le bikepacking.</li>
+        </ul>
+
+        <div class="loc-actions">
+          <button type="button" class="btn btn--primary" data-open-quote="location">
+            Réserver une location
+          </button>
+          <a href="#contact" class="btn btn--secondary-light">
+            Poser une question
+          </a>
+        </div>
+      </div>
+
+      <div class="location-mosaic">
+        <img
+          src="media/location-paysage.jpg"
+          alt="Voyage en vélo cargo Unikle face aux paysages du Béarn"
+          width="700"
+          height="520"
+          loading="lazy"
+          class="mosaic-main"
+        />
+        <img
+          src="media/location-balade.jpg"
+          alt="Balade en biporteur Unikle sur les routes secondaires du Béarn"
+          width="400"
+          height="300"
+          loading="lazy"
+        />
+        <img
+          src="media/location-aventure.jpg"
+          alt="Aventure et slow tourisme en vélo cargo électrique"
+          width="400"
+          height="300"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .location-layout {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: clamp(2rem, 4vw, 3.8rem);
+    align-items: center;
+  }
+
+  .location-copy h2 {
+    font-size: clamp(1.85rem, 3.3vw, 2.65rem);
+    margin-top: 0.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .location-copy p {
+    color: var(--text-dark-muted);
+    font-size: 1.04rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .loc-perks {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.8rem;
+    display: grid;
+    gap: 0.7rem;
+  }
+
+  .loc-perks li {
+    position: relative;
+    padding-left: 1.4rem;
+    color: var(--text-dark-muted);
+  }
+
+  .loc-perks li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--crimson);
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.2;
+  }
+
+  .loc-perks strong {
+    color: var(--text-dark);
+  }
+
+  .loc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .location-mosaic {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+
+  .location-mosaic img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+  }
+
+  .location-mosaic .mosaic-main {
+    grid-column: 1 / -1;
+    height: 290px;
+  }
+
+  @media (max-width: 920px) {
+    .location-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

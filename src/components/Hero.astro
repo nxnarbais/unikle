@@ -1,0 +1,220 @@
+<section id="top" class="hero section--dark">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow eyebrow--light">
+        <span class="dot"></span>
+        Artisan cadreur · Lucq-de-Béarn (64) · Acier Chromoly
+      </span>
+
+      <h1>
+        Un utilitaire qui ne tombe pas en panne.<br />
+        <span>Un vélo qui remplace une voiture.</span>
+      </h1>
+
+      <p class="hero-sub">
+        Biporteurs électriques soudés à la main au pied des Pyrénées.
+        Conçus pour encaisser <strong>200 kg</strong> en côte sans faiblir,
+        transporter vos enfants ou votre matériel pro, et durer des décennies.
+      </p>
+
+      <div class="hero-ctas">
+        <button type="button" class="btn btn--primary" data-open-quote="devis">
+          Demander un devis sur-mesure
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="btn btn--secondary-dark" data-open-quote="location">
+          Louer / Essayer en Béarn
+        </button>
+      </div>
+
+      <dl class="hero-metrics">
+        <div>
+          <dt>Autonomie max</dt>
+          <dd>200 km</dd>
+        </div>
+        <div>
+          <dt>Charge totale</dt>
+          <dd>200 kg</dd>
+        </div>
+        <div>
+          <dt>Caisse avant</dt>
+          <dd>225 L · 80 kg</dd>
+        </div>
+        <div>
+          <dt>Châssis</dt>
+          <dd>Acier 4130</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <div class="bike-stage">
+        <img
+          src="media/biporteur-profile.png"
+          alt="Biporteur électrique Unikle en acier Chromoly rouge fabriqué en Béarn"
+          width="1200"
+          height="520"
+          fetchpriority="high"
+        />
+        <div class="callout callout--motor">
+          <strong>Moteur roue avant silencieux</strong>
+          <span>+ freinage électrique régénératif</span>
+        </div>
+        <div class="callout callout--frame">
+          <strong>Tubes 6m cintrés &amp; soudés main</strong>
+          <span>Réparable à vie, zéro obsolescence</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(3rem, 6vw, 5.5rem);
+  }
+
+  .hero-glow {
+    position: absolute;
+    inset: -20% -10% auto auto;
+    width: 680px;
+    height: 680px;
+    background: radial-gradient(circle, rgba(200, 35, 44, 0.22) 0%, rgba(14, 17, 23, 0) 68%);
+    pointer-events: none;
+  }
+
+  .hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: center;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--crimson);
+    box-shadow: 0 0 0 4px rgba(200, 35, 44, 0.25);
+  }
+
+  h1 {
+    font-size: clamp(2.15rem, 4.2vw, 3.45rem);
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+    color: var(--text-light);
+  }
+
+  h1 span {
+    color: #ff6b72;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    color: var(--text-light-muted);
+    max-width: 56ch;
+    margin-bottom: 2rem;
+  }
+
+  .hero-sub strong {
+    color: var(--text-light);
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--border-dark);
+    margin: 0;
+  }
+
+  .hero-metrics dt {
+    font-size: 0.78rem;
+    color: var(--text-light-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-metrics dd {
+    margin: 0.25rem 0 0;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-light);
+  }
+
+  .bike-stage {
+    position: relative;
+    background: radial-gradient(circle at 50% 55%, #ffffff 0%, #ebe7df 100%);
+    border-radius: var(--radius-lg);
+    padding: 2.2rem 1.4rem 3.4rem;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .bike-stage img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.22));
+  }
+
+  .callout {
+    position: absolute;
+    background: rgba(14, 17, 23, 0.92);
+    color: var(--text-light);
+    padding: 0.65rem 0.95rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 0.78rem;
+    line-height: 1.35;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+  }
+
+  .callout strong {
+    display: block;
+    font-size: 0.82rem;
+    color: #fff;
+  }
+
+  .callout span {
+    color: var(--text-light-muted);
+  }
+
+  .callout--motor {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .callout--frame {
+    left: 1rem;
+    top: 1rem;
+  }
+
+  @media (max-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 540px) {
+    .callout--frame {
+      display: none;
+    }
+  }
+</style>

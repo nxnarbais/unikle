@@ -1,0 +1,162 @@
+<section id="faq" class="section section--white">
+  <div class="container about-faq-grid">
+    <div class="about-card">
+      <span class="eyebrow">L’artisan derrière Unikle</span>
+      <h2>« J’ai quitté Pau pour Lucq-de-Béarn avec une obsession : tout faire à vélo. »</h2>
+      <p>
+        Moi, c’est <strong>Adrien</strong>. Cycliste enduro et vélotafeur par tous les temps,
+        papa de deux enfants : quand j’ai voulu remplacer la voiture à la campagne, les cargos
+        du commerce ne tenaient pas la distance ni le relief.
+      </p>
+      <p>
+        J’ai donc conçu mon propre biporteur : un cadre en acier Chromoly pensé pour encaisser
+        les routes béarnaises, réparable localement et adapté à votre métier comme à votre famille.
+      </p>
+      <img
+        src="media/atelier-pieces.jpg"
+        alt="Pièces acier soudées à la main sur l'établi de l'atelier Unikle"
+        width="640"
+        height="420"
+        loading="lazy"
+      />
+    </div>
+
+    <div class="faq-col">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Vos questions avant de passer au cargo</h2>
+
+      <div class="faq-list">
+        <details open>
+          <summary>Pourquoi choisir un cadre en acier Chromoly plutôt qu’en aluminium ?</summary>
+          <p>
+            L’acier chrome-molybdène absorbe mieux les vibrations sur route dégradée, supporte de
+            fortes charges sans fatigue structurelle et surtout se répare facilement chez un soudeur.
+            C’est l’assurance d’un vélo durable sur 15 à 20 ans.
+          </p>
+        </details>
+
+        <details>
+          <summary>Est-ce que le moteur tient le coup dans les côtes chargé à 200 kg ?</summary>
+          <p>
+            Oui. Le moteur roue avant est coupleux, silencieux et associé à un capteur de pédalier
+            progressif ainsi qu’à une gâchette d’aide au démarrage au guidon. En descente, le freinage
+            électrique régénératif soulage les freins hydrauliques.
+          </p>
+        </details>
+
+        <details>
+          <summary>Puis-je personnaliser la caisse pour mon activité professionnelle ?</summary>
+          <p>
+            Oui, c’est tout l’intérêt de la fabrication à l’atelier : caisse fermée, plateau ouvert,
+            supports d’outillage ou tubes supérieurs amovibles selon votre besoin exact.
+          </p>
+        </details>
+
+        <details>
+          <summary>Comment essayer ou louer un vélo avant de commander ?</summary>
+          <p>
+            Vous pouvez réserver une location à la journée ou au week-end directement à Lucq-de-Béarn
+            via le bouton « Louer » ou par téléphone au 06 76 89 55 54.
+          </p>
+        </details>
+
+        <details>
+          <summary>Existe-t-il des aides financières pour les pros et les particuliers ?</summary>
+          <p>
+            Selon votre commune, votre département ou votre statut d’entreprise (CEE, bonus vélo cargo,
+            aides ZFE), une partie de l’investissement peut être subventionnée. Nous vous fournissons un
+            devis conforme pour vos dossiers.
+          </p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-faq-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: clamp(2rem, 4vw, 3.8rem);
+    align-items: start;
+  }
+
+  .about-card {
+    background: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+  }
+
+  .about-card h2 {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    margin-top: 0.65rem;
+    margin-bottom: 1rem;
+  }
+
+  .about-card p {
+    color: var(--text-dark-muted);
+    margin-bottom: 1rem;
+  }
+
+  .about-card img {
+    margin-top: 1.2rem;
+    border-radius: var(--radius-md);
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .faq-col h2 {
+    font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+    margin-top: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .faq-list {
+    display: grid;
+    gap: 0.8rem;
+  }
+
+  details {
+    background: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: 1.05rem 1.25rem;
+  }
+
+  summary {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.02rem;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  summary::after {
+    content: '+';
+    font-size: 1.3rem;
+    color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  details[open] summary::after {
+    content: '−';
+  }
+
+  details p {
+    margin-top: 0.8rem;
+    color: var(--text-dark-muted);
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 920px) {
+    .about-faq-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

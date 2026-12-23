@@ -1,0 +1,124 @@
+<section id="contact" class="section section--dark">
+  <div class="container contact-banner">
+    <div class="contact-copy">
+      <span class="eyebrow eyebrow--light">Passez à l’action</span>
+      <h2>Un projet pro, une famille à équiper ou une envie de location ?</h2>
+      <p>
+        Discutez directement avec Adrien à l’atelier de Lucq-de-Béarn pour chiffrer votre
+        biporteur sur-mesure ou bloquer vos dates de location.
+      </p>
+
+      <div class="direct-links">
+        <a href="tel:+33676895554" class="direct-pill">
+          <span>Téléphone</span>
+          <strong>06 76 89 55 54</strong>
+        </a>
+        <a href="mailto:bonjour@unikle.fr" class="direct-pill">
+          <span>Email atelier</span>
+          <strong>bonjour@unikle.fr</strong>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-cta-box">
+      <h3>Réponse rapide sous 24–48h</h3>
+      <p>Précisez votre usage (pro, famille, location, kit) et vos contraintes de charge ou de terrain.</p>
+      <div class="cta-stack">
+        <button type="button" class="btn btn--primary" data-open-quote="devis">
+          Demander un devis gratuit
+        </button>
+        <button type="button" class="btn btn--secondary-dark" data-open-quote="location">
+          Réserver une location / essai
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact-banner {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: center;
+    background: linear-gradient(135deg, #171d28 0%, #10141c 100%);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-lg);
+    padding: clamp(2rem, 4vw, 3.2rem);
+  }
+
+  .contact-copy h2 {
+    font-size: clamp(1.75rem, 3vw, 2.45rem);
+    margin-top: 0.65rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-copy p {
+    color: var(--text-light-muted);
+    margin-bottom: 1.6rem;
+    max-width: 52ch;
+  }
+
+  .direct-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .direct-pill {
+    background: var(--bg-dark-card);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    transition: border-color 0.2s ease;
+  }
+
+  .direct-pill:hover {
+    border-color: var(--crimson);
+  }
+
+  .direct-pill span {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-light-muted);
+  }
+
+  .direct-pill strong {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+
+  .contact-cta-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-md);
+    padding: 1.8rem;
+  }
+
+  .contact-cta-box h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .contact-cta-box p {
+    color: var(--text-light-muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .cta-stack {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  @media (max-width: 880px) {
+    .contact-banner {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
