@@ -1,0 +1,14 @@
+.github/workflows/deploy.yml
+  h_c48f198b8665b9 19-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6657ffb04727c328db1f34c9f5f0383b516fdb07",
+  "prompts": {},
+  "humans": {
+    "h_c48f198b8665b9": {
+      "author": "Nicolas Narbais <nicolas.narbais@gmail.com>"
+    }
+  }
+}
