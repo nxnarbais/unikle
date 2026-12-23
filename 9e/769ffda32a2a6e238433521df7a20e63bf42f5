@@ -1,0 +1,19 @@
+WEBSITE-REVIEW.md
+  s_3bd869daaa0563::t_5e5c9c9fb5df73 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9e769ffda32a2a6e238433521df7a20e63bf42f5",
+  "prompts": {},
+  "sessions": {
+    "s_3bd869daaa0563": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ca2c17b4-99d8-4f43-931b-b94e49612daa",
+        "model": "unknown"
+      },
+      "human_author": "Nicolas Narbais <nicolas.narbais@gmail.com>"
+    }
+  }
+}
